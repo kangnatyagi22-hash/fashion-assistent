@@ -1,0 +1,7 @@
+{
+  "name": "VogueAI - Your Personal Fashion Assistant",
+  "description": "An AI-powered fashion companion that helps you style outfits, get feedback on your look, and discover new trends.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
